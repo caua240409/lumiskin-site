@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LumiSkin - Depilação facial indolor e portátil</title>
+  <style>
+    body { font-family: 'Poppins', sans-serif; background: #fff; color: #333; margin: 0; }
+    header { text-align: center; padding: 2rem 1rem; }
+    h1 { font-size: 2rem; color: #111; }
+    h2 { font-size: 1.25rem; color: #555; margin-bottom: 1rem; }
+    .hero { text-align: center; padding: 2rem 1rem; background: #fafafa; }
+    .hero img { width: 240px; border-radius: 20px; }
+    .btn { display: inline-block; background: #f6b1c0; color: #fff; padding: 1rem 2rem; border-radius: 30px; text-decoration: none; font-weight: 600; transition: 0.3s; }
+    .btn:hover { background: #e594ac; }
+    .benefits { display: grid; gap: 1rem; padding: 2rem 1rem; max-width: 600px; margin: auto; }
+    .benefit { background: #fff0f4; padding: 1rem; border-radius: 12px; text-align: center; }
+    .price { text-align: center; padding: 2rem 1rem; background: #fafafa; }
+    .old-price { text-decoration: line-through; color: #999; }
+    .video { text-align: center; padding: 2rem 1rem; }
+    footer { text-align: center; padding: 2rem 1rem; font-size: 0.9rem; background: #fdfdfd; color: #777; }
+    form { max-width: 400px; margin: auto; display: flex; flex-direction: column; gap: 1rem; }
+    input, textarea { padding: 0.75rem; border-radius: 8px; border: 1px solid #ccc; font-size: 1rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>LumiSkin</h1>
+    <h2>Depilação facial indolor e portátil ✨</h2>
+  </header>
+
+  <section class="hero">
+    <img src="https://cdn.pixabay.com/photo/2019/07/19/13/10/epilator-4349470_1280.jpg" alt="Mini depilador facial elétrico">
+    <p>Elimine os pelos faciais em segundos — com segurança e estilo.</p>
+  </section>
+
+  <section class="benefits">
+    <div class="benefit">✅ Indolor e segura — remove pelos sem irritar a pele</div>
+    <div class="benefit">🔋 Recarregável via USB — use onde quiser</div>
+    <div class="benefit">👜 Compacta — cabe na bolsa, ideal para o dia a dia</div>
+    <div class="benefit">🌸 Design elegante — discreta e moderna</div>
+  </section>
+
+  <section class="video">
+    <h2>Veja como é fácil ter pele lisa em segundos</h2>
+    <video width="320" height="240" controls>
+      <source src="https://cdn.pixabay.com/vimeo/335784926/depilator-18574.mp4?width=640&hash=2b31e94a6a3a" type="video/mp4">
+      Seu navegador não suporta o vídeo.
+    </video>
+  </section>
+
+  <section id="checkout" class="price">
+    <p class="old-price">De R$149,90</p>
+    <h2><strong>Por apenas R$89,90</strong></h2>
+    <form action="https://www.mercadopago.com.br/checkout/pay?pref_id=SEU_LINK_DE_PAGAMENTO" method="get" target="_blank">
+      <input type="text" name="nome" placeholder="Nome completo" required>
+      <input type="email" name="email" placeholder="E-mail" required>
+      <textarea name="endereco" placeholder="Endereço de entrega" required></textarea>
+      <button type="submit" class="btn">Pagar via Pix</button>
+    </form>
+    <p>Pagamento 100% seguro via Pix. Envio confirmado em até 24h após a confirmação.</p>
+  </section>
+
+  <footer>
+    <p>© 2025 LumiSkin - Beleza prática e moderna</p>
+    <p><a href="#">Política de Entrega e Reembolso</a> | <a href="mailto:suporte@lumiskin.com">Contato</a></p>
+  </footer>
+</body>
+</html>
